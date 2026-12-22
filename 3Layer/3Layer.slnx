@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="D:/sinh/VS Studio - Practice/3Layer/BLL/BLL.csproj" />
+  <Project Path="D:/sinh/VS Studio - Practice/3Layer/DAL/DAL.csproj" />
+  <Project Path="D:/sinh/VS Studio - Practice/3Layer/UI/UI.csproj" />
+</Solution>
